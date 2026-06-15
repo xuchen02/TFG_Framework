@@ -7,6 +7,7 @@ from plugins.zombie_hunter import ZombiePlugin
 from plugins.scan_headers import SecurityHeadersPlugin
 from plugins.scan_sqli import SQLInjectionPlugin
 from plugins.scan_bola import BOLAScannerPlugin
+from plugins.brute_force import BruteForcePlugin
 
 # Inicializar colorama para resetear colores automáticamente al final de cada print
 init(autoreset=True)
@@ -37,7 +38,8 @@ def main():
         ZombiePlugin(),
         SecurityHeadersPlugin(),
         SQLInjectionPlugin(),
-        BOLAScannerPlugin()
+        BOLAScannerPlugin(),
+        BruteForcePlugin()
     ]
 
     # 3. Motor de Ejecución
